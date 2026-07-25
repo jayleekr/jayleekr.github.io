@@ -47,7 +47,7 @@
     "mermaid": "^11.15.0",
     "notion-to-md": "^3.1.9",
     "remark-mermaid": "^0.2.0",
-    "sharp": "^0.34.3"
+    "sharp": "^0.35.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.4",
